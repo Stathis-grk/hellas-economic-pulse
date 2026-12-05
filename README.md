@@ -13,3 +13,10 @@ Inflation (HICP), GDP and components, unemployment, retail sales, industrial pro
 ## Source
 
 Eurostat, geo = Greece (EL).
+
+
+## What this project does
+
+The project covers the whole path from raw data to a published, interactive web page:
+1. Collect: a Python notebook downloads six Eurostat datasets for Greece and saves each one as a sheet in an Excel workbook.
+2. Build: a Python script reads that workbook, cleans and labels the series.
