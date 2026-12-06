@@ -23,7 +23,7 @@ The page has one tab per dataset. In every tab you can choose the category, meas
 
 ## Step 1: Collect the data (Python notebook)
 
-The notebook `data_collection/Greece_Economic_Database.ipynb` does the following:
+The notebook `Greece_Economic_Database.ipynb` does the following:
 
 1. Installs the packages `requests`, `openpyxl` and `eurostat`.
 2. Defines the project settings: the country code (`EL` for Greece), the output folder `Greece_Economic_Data/` and the Excel file name.
